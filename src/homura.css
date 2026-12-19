@@ -1,0 +1,401 @@
+/* Homura-inspired theme — warm minimal, dark accent bands */
+
+.homura-main {
+  max-width: none !important;
+  padding: 0 !important;
+}
+
+.homura-section {
+  padding: 5rem 1.5rem;
+}
+
+.homura-section-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+
+.homura-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+/* Shared photo background utilities */
+.homura-photo-bg {
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.homura-hero.homura-hero--bg.homura-photo-bg--home {
+  background-color: var(--bg-beige);
+  background-image: url('/images/home-hero.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 68% center;
+}
+
+.homura-photo-bg--auth {
+  background-image: url('/images/hero-background.jpg');
+  background-position: center center;
+}
+
+/* Hero — full-bleed background */
+.homura-hero--bg {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.homura-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    102deg,
+    rgba(243, 240, 234, 0.94) 0%,
+    rgba(243, 240, 234, 0.72) 32%,
+    rgba(243, 240, 234, 0.2) 55%,
+    rgba(21, 24, 22, 0.15) 100%
+  );
+  pointer-events: none;
+}
+
+.homura-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 6rem 1.5rem 4.5rem;
+  min-height: min(90vh, 54rem);
+  display: flex;
+  align-items: center;
+}
+
+.homura-hero:not(.homura-hero--bg) {
+  background: var(--bg-cream);
+}
+
+.homura-hero h1 {
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.25rem;
+  color: var(--text);
+}
+
+.homura-hero-copy {
+  max-width: 36rem;
+}
+
+.homura-hero-lead {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: var(--muted);
+  max-width: 32rem;
+  margin: 0 0 2rem;
+}
+
+.homura-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.6rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 2px;
+  border: 1px solid transparent;
+  transition: transform 0.2s, background 0.2s, color 0.2s;
+}
+
+.homura-btn:hover {
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.homura-btn-dark {
+  background: var(--dark);
+  color: #fff;
+}
+
+.homura-btn-dark:hover {
+  background: var(--dark-hover);
+  color: #fff;
+}
+
+.homura-btn-outline {
+  background: transparent;
+  border-color: var(--dark);
+  color: var(--dark);
+}
+
+.homura-btn-outline:hover {
+  background: var(--dark);
+  color: #fff;
+}
+
+/* About */
+.homura-about {
+  background: var(--surface);
+}
+
+.homura-about h2 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  max-width: 48rem;
+  margin: 0 0 2rem;
+  line-height: 1.2;
+}
+
+.homura-prose {
+  max-width: 42rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.homura-prose p {
+  margin: 0;
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.homura-prose strong {
+  color: var(--text);
+}
+
+/* Services — beige band */
+.homura-services {
+  background: var(--bg-beige);
+}
+
+.homura-section-title {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.75rem;
+}
+
+.homura-section-sub {
+  color: var(--muted);
+  max-width: 36rem;
+  margin: 0 0 2.5rem;
+  line-height: 1.6;
+}
+
+.homura-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.homura-service-card {
+  background: var(--surface);
+  padding: 1.75rem 1.5rem;
+  border: 1px solid rgba(21, 24, 22, 0.06);
+  transition: box-shadow 0.25s;
+}
+
+.homura-service-card:hover {
+  box-shadow: 0 16px 40px rgba(21, 24, 22, 0.08);
+}
+
+.homura-service-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.65rem;
+}
+
+.homura-service-card p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.homura-service-num {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+/* Dark CTA */
+.homura-cta {
+  background: var(--dark);
+  color: #fff;
+  text-align: center;
+}
+
+.homura-cta h2 {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin: 0 0 1rem;
+  color: #fff;
+}
+
+.homura-cta p {
+  color: rgba(255, 255, 255, 0.72);
+  max-width: 36rem;
+  margin: 0 auto 2rem;
+  line-height: 1.65;
+}
+
+.homura-cta .homura-btn-outline {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+
+.homura-cta .homura-btn-outline:hover {
+  background: #fff;
+  color: var(--dark);
+}
+
+/* Footer */
+.homura-footer {
+  background: var(--dark);
+  color: rgba(255, 255, 255, 0.65);
+  padding: 3rem 1.5rem 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.homura-footer-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.homura-footer-brand {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.homura-footer small {
+  display: block;
+  max-width: 20rem;
+  line-height: 1.5;
+}
+
+/* Auth — split panel (Homura-style) */
+.auth-page.auth-page-split {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: stretch;
+  min-height: calc(100vh - 4.25rem);
+  padding: 0;
+  background: var(--bg-cream);
+}
+
+.auth-page-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+}
+
+.auth-page-visual.homura-photo-bg--auth {
+  position: relative;
+  min-height: 20rem;
+  background-color: var(--bg-beige);
+  background-image: url('/images/hero-background.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+}
+
+.auth-page-visual-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    var(--bg-cream) 0%,
+    rgba(243, 240, 234, 0.25) 32%,
+    rgba(21, 24, 22, 0.28) 100%
+  );
+  pointer-events: none;
+}
+
+.auth-page-visual-caption {
+  position: absolute;
+  left: 2rem;
+  bottom: 2rem;
+  right: 2rem;
+  max-width: 20rem;
+  padding: 1rem 1.15rem;
+  background: rgba(250, 248, 244, 0.92);
+  border: 1px solid rgba(21, 24, 22, 0.08);
+  border-radius: 2px;
+}
+
+.auth-page-visual-caption p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.auth-page-visual-caption strong {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 0.35rem;
+}
+
+@media (max-width: 900px) {
+  .auth-page.auth-page-split {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .auth-page-visual {
+    order: -1;
+    min-height: 14rem;
+    max-height: 16rem;
+  }
+
+  .auth-page-visual-caption {
+    display: none;
+  }
+
+  .homura-hero-inner {
+    min-height: auto;
+    padding-top: 5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .homura-hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(243, 240, 234, 0.92) 0%,
+      rgba(243, 240, 234, 0.78) 45%,
+      rgba(21, 24, 22, 0.35) 100%
+    );
+  }
+
+  .homura-service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .homura-section {
+    padding: 3.5rem 1.25rem;
+  }
+}
